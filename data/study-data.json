@@ -1,0 +1,18 @@
+{
+  "theme": "light",
+  "name": "",
+  "target": 120,
+  "sessions": [],
+  "cards": [],
+  "quizzes": [],
+  "wrong": [],
+  "notes": [],
+  "mistakes": [],
+  "routine": [],
+  "plan": [],
+  "settings": {
+    "pomodoro": 25,
+    "shortBreak": 5,
+    "longBreak": 15
+  }
+}
